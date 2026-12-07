@@ -15,6 +15,8 @@ A public, reviewable explanation of how ChatGPT and the PrompTugal team exchange
 7. [Researcher hand-off proposal](research/researcher-handoff.md)
 8. [SGraph library and Issues-FS reading guide](research/sgraph-library-issues-fs.md)
 
+9. [Clone the repository and use SGit](https://github.com/riskmandate-chatgpt/ChatGPT__Agent__PrompTugal/blob/cg-1/researcher/docs/git-and-sgit.md)
+
 [Interactive site](index.html) (renders when GitHub Pages is enabled or when the file is served as a website).
 
 ## Canonical references
