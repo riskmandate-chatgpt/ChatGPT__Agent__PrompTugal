@@ -2,7 +2,7 @@
 
 ## Codex Cloud network access
 
-In ChatGPT on web or desktop, open **Settings → Codex Cloud → Environments → … → Edit** for the environment assigned to the developer. Under **Public internet access → Additional allowed domains**, add the exact hostname of the approved SGit API. The SGit guide uses `dev.send.sgraph.ai` as an example. Allow package manager domains to install from PyPI and ensure the applicable network policy permits write requests for vault uploads. Save, republish, and start a new task using that environment. If organisation-level Agent Security controls the setting, contact the workspace administrator.
+In ChatGPT on web or desktop, open **Settings → Codex Cloud → Environments → … → Edit** for the environment assigned to the developer. Under **Public internet access → Additional allowed domains**, add the exact hostname of the approved SGit API. The SGit guide uses `dev.send.sgraph.ai` as an example. Allow package manager domains to install from PyPI and ensure the applicable network policy permits write requests for vault uploads. Save, republish, and start a new task using that environment. If organisation-level Agent Security controls access, a workspace admin can open **Admin Console → Agent Security → Codex Cloud → Requirements → Manage Networking** and allow the same hostname. Use **Global** if the host should be shared across policies. [Agent Security guide](https://learn.chatgpt.com/docs/enterprise/agent-security)
 
 [OpenAI cloud environment guide](https://learn.chatgpt.com/docs/environments/cloud-environments) · [SGit vault agent guide](https://web-summit.sgit.ai/vault-agent/)
 
