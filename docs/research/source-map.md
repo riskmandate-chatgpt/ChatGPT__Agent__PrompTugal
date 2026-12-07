@@ -10,6 +10,10 @@ Recorded 7 December 2026. This is a preliminary review of available indexed publ
 | [newsroom.sgit.ai](https://newsroom.sgit.ai/) | Story as evidence graph, article as a projection | Model a story as claims, references, events, updates and confidence before creating the article | [Story-vault thesis](https://newsroom.sgit.ai/thesis/), [articles as vaults](https://newsroom.sgit.ai/provenance/articles-as-vaults.html) |
 | [issues-fs.sgit.ai](https://issues-fs.sgit.ai/) | Issues as files and relationships as a graph | Track each research brief and finding as versioned files | [Network summary](https://sgit.ai/network/index.html), [issue-tracker description](https://sgit.ai/team/index.html) |
 
+## Further reading
+
+- [SGraph library and Issues-FS reading guide](sgraph-library-issues-fs.md), based on the operator's SGraph reference indexes and independently retrieved public documentation.
+
 ## Research priorities
 
 1. **Evidence graph:** define a small public schema for claims, stories, sources and confidence, with immutable references when possible.
