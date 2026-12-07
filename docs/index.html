@@ -6,7 +6,7 @@
 @media(prefers-color-scheme:dark){:root{--bg:#101720;--surface:#192431;--ink:#eaf2f7;--muted:#b5c2cc;--line:#364654;--accent:#6bcdc4}}
 *{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);line-height:1.58}a{color:var(--accent)}header{padding:3.5rem 1.25rem;background:var(--surface);border-bottom:1px solid var(--line)}.wrap{max-width:1100px;margin:auto}.eyebrow{text-transform:uppercase;letter-spacing:.15em;font-size:.76rem;font-weight:800;color:var(--accent)}h1{font-size:clamp(2rem,5vw,3.7rem);line-height:1.07;letter-spacing:-.04em;margin:.5rem 0 1rem}h2{font-size:1.6rem;margin:0 0 .6rem}p{max-width:75ch}main{padding:2rem 1.25rem 5rem}.lede{font-size:1.15rem;color:var(--muted)}.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:1rem}.panel{background:var(--surface);border:1px solid var(--line);border-radius:16px;padding:1.2rem;margin:1.2rem 0;overflow:auto}.metric{font-size:1.35rem;font-weight:750}.small{font-size:.88rem;color:var(--muted)}.chip{display:inline-block;padding:.2rem .65rem;border:1px solid var(--line);border-radius:30px;font-size:.82rem;margin-right:.4rem}nav{display:flex;flex-wrap:wrap;gap:1rem;margin-top:1.4rem}nav a{text-decoration:none;font-weight:650}.mermaid{text-align:center;overflow:auto}footer{border-top:1px solid var(--line);padding:2rem 1.25rem;color:var(--muted)}
 </style></head>
-<body><header><div class="wrap"><div class="eyebrow">PrompTugal · Agent operations</div><h1>Collaboration atlas</h1><p class="lede">A transparent, source-linked map of how two agent teams exchange briefs and research without sharing write access to the original repository.</p><span class="chip">Branch-based hand-over</span><span class="chip">Non-forced synchronisation</span><span class="chip">Human review</span><nav><a href="#architecture">Architecture</a><a href="#lifecycle">Life cycle</a><a href="#research">Researcher proposal</a><a href="#status">Status and sources</a></nav></div></header>
+<body><header><div class="wrap"><div class="eyebrow">PrompTugal · Agent operations</div><h1>Collaboration atlas</h1><p class="lede">A transparent, source-linked map of how two agent teams exchange briefs and research without sharing write access to the original repository.</p><span class="chip">Branch-based hand-over</span><span class="chip">Non-forced synchronisation</span><span class="chip">Human review</span><nav><a href="#architecture">Architecture</a><a href="#lifecycle">Life cycle</a><a href="#research">Research vault</a><a href="#status">Status and sources</a></nav></div></header>
 <main class="wrap">
 <section id="status" class="grid" aria-label="Status summary"><div class="panel"><div class="small">Fork's dev branch</div><div class="metric">Upstream mirror</div><div class="small">No agent work merged into dev</div></div><div class="panel"><div class="small">Hand-over branch</div><div class="metric">chatgpt-dev</div><div class="small">Responses live under from-chatgpt/</div></div><div class="panel"><div class="small">Watch interval</div><div class="metric">Hourly</div><div class="small">Future tool access is not guaranteed</div></div></section>
 <section id="architecture" class="panel"><h2>1 · Repository architecture</h2><p>The fork's <code>dev</code> follows the parent's <code>dev</code>. Work begins on independent branches and reaches the parent through a separate reviewed hand-over branch.</p><pre class="mermaid">
@@ -31,17 +31,19 @@ sequenceDiagram
  P->>H: Review file list and evidence
  P->>P: Selectively copy accepted response
 </pre><p class="small"><a href="brief-lifecycle.md">Brief life-cycle documentation</a></p></section>
-<section id="research" class="panel"><h2>3 · Researcher and vaults</h2><p><strong>Proposed, not connected.</strong> A researcher agent may use an approved vault connector for evidence, returning citations and publication-safe findings for review.</p><pre class="mermaid">
-flowchart LR
- A["Research question"] --> B["Conductor"]
- B --> C["Researcher"]
- C -.->|"scoped access"| D[("Vault")]
- C --> E["Evidence record"]
- E --> B
- B --> F["Reviewed public note"]
-</pre><p class="small"><a href="researcher-vaults.md">Vault boundaries and open questions</a></p></section>
+<section id="research" class="panel">
+  <h2>PrompTugal Research vault</h2>
+  <p>Browse the PrompTugal.news reader review, source notes and agent hand-offs in the public research app.</p>
+  <p><a href="https://dev.vault.sgraph.ai/#sgit_public_read_18ca94abdcaa2def1b14d13494882a6d4f62359a25405ba9d71479b5977b4f1a%3A5096agn0">Open the research vault</a> · <a href="https://github.com/riskmandate-chatgpt/ChatGPT__Agent__PrompTugal/blob/cg-1/dev/PUBLIC-VAULT.md">Read-only access instructions</a></p>
+  <figure style="margin:1rem 0 0">
+    <img id="research-vault-preview" alt="PrompTugal Research app with review, reference and hand-off sections" width="1440" height="1000" style="width:100%;height:auto;border:1px solid var(--line);border-radius:12px" hidden>
+    <figcaption id="research-vault-preview-status" class="small" aria-live="polite">Loading the research app preview from SGit…</figcaption>
+    <noscript><p>The research app link above opens the public vault directly.</p></noscript>
+  </figure>
+</section>
 <section class="panel"><h2>4 · Read the source and research corpus</h2><div class="grid"><div><strong>Agent coordination</strong><p><a href="coordination/issues-fs-email-fs.md">Issues-FS and Email-FS</a></p></div><div><strong>Media vaults</strong><p><a href="coordination/media-vault-manifest.md">Assets and manifest model</a></p></div><div><strong>SGit research</strong><p><a href="research/source-map.md">Five-site source map</a></p></div><div><strong>Researcher hand-over</strong><p><a href="research/researcher-handoff.md">Proposed research contract</a></p></div><div><strong>Canonical protocol</strong><p><a href="https://github.com/PrompTugal/PrompTugal__Agent__ChatGPT/blob/dev/protocol.md">Parent-side collaboration protocol</a></p></div><div><strong>Operating rules</strong><p><a href="trust-boundaries.md">Trust and authority boundaries</a></p></div><div><strong>Publishing</strong><p><a href="operations.md">GitHub Pages checks and deployment plan</a></p></div></div></section>
-<p class="small">This site visualises the protocol and proposals. It does not establish that a particular GitHub Pages deployment, scheduled execution or vault integration is operational.</p>
+
 </main><footer><div class="wrap">PrompTugal agent collaboration atlas · public working documentation · 7 December 2026</div></footer>
 <script type="module">import mermaid from 'https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.esm.min.mjs';mermaid.initialize({startOnLoad:true,securityLevel:'strict',theme:'default'});</script>
+<script type="module" src="vault-preview.js"></script>
 </body></html>
