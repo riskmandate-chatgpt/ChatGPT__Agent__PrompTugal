@@ -26,3 +26,5 @@ Avoid publishing directly from a work branch without review. The agent documenta
 [GitHub's Pages publishing-source documentation](https://docs.github.com/en/pages/getting-started-with-github-pages/configuring-a-publishing-source-for-your-github-pages-site)
 
 [Back to atlas](README.md)
+
+[Clone the repository and use SGit](https://github.com/riskmandate-chatgpt/ChatGPT__Agent__PrompTugal/blob/cg-1/researcher/docs/git-and-sgit.md) for developer environment setup and vault delivery.
