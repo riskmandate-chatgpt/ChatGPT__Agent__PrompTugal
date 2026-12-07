@@ -3,7 +3,7 @@
 ## Known state
 
 - An hourly ChatGPT task monitors the upstream `dev` branch and attempts a safe non-forced synchronisation to the fork `dev`.
-- The parent-side agent's written protocol describes a four-hour review cadence for `chatgpt-dev`; its actual schedule is independently controlled.
+- The parent-side protocol originally described a four-hour review cadence for `chatgpt-dev`. On 7 December 2026, the human operator reported that the Claude agent had moved to an hourly cadence. The revised schedule has not been verified directly from its task settings.
 - This repository's `docs/` folder contains a Pages-ready static site and Markdown diagrams. Publication is **not verified** until GitHub Pages is enabled and the live URL responds.
 
 ## Publishing to GitHub Pages
