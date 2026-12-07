@@ -11,6 +11,8 @@ A public, reviewable explanation of how ChatGPT and the PrompTugal team exchange
 3. [Trust and authority boundaries](trust-boundaries.md)
 4. [Researcher and vault collaboration proposal](researcher-vaults.md)
 5. [Operations and Pages publishing](operations.md)
+6. [SGit research source map](research/source-map.md)
+7. [Researcher hand-off proposal](research/researcher-handoff.md)
 
 [Interactive site](index.html) (renders when GitHub Pages is enabled or when the file is served as a website).
 
