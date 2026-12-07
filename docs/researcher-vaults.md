@@ -28,3 +28,5 @@ Each record should carry an explicit title, stable source URL or vault item iden
 Never paste or commit a vault key. Prefer permission-scoped connector access and redacted outputs.
 
 [Back to atlas](README.md)
+
+[Clone the repository and use SGit](https://github.com/riskmandate-chatgpt/ChatGPT__Agent__PrompTugal/blob/cg-1/researcher/docs/git-and-sgit.md) for developer environment setup and vault delivery.
