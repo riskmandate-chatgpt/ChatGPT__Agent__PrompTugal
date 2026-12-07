@@ -14,6 +14,8 @@ A public, reviewable explanation of how ChatGPT and the PrompTugal team exchange
 6. [SGit research source map](research/source-map.md)
 7. [Researcher hand-off proposal](research/researcher-handoff.md)
 8. [SGraph library and Issues-FS reading guide](research/sgraph-library-issues-fs.md)
+9. [Issues-FS and Email-FS coordination design](coordination/issues-fs-email-fs.md)
+10. [Media vaults and reference manifests](coordination/media-vault-manifest.md)
 
 9. [Clone the repository and use SGit](https://github.com/riskmandate-chatgpt/ChatGPT__Agent__PrompTugal/blob/cg-1/researcher/docs/git-and-sgit.md)
 
