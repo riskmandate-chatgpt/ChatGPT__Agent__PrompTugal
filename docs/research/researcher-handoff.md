@@ -56,3 +56,5 @@ No vault key, password, credential or unredacted restricted source goes into a p
 Give the researcher one bounded public-source question: compare the explicit development and publication invariants from the five referenced SGit sites, return a citation table, and flag conflicts or uncertainty. The conductor then produces a reviewable issue and an infographic without changing fork `dev`.
 
 [Back to atlas](../README.md)
+
+[Clone the repository and use SGit](https://github.com/riskmandate-chatgpt/ChatGPT__Agent__PrompTugal/blob/cg-1/researcher/docs/git-and-sgit.md) for developer environment setup and vault delivery.
